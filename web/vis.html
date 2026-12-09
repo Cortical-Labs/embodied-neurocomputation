@@ -1,0 +1,40 @@
+<div class="visualiser-container">
+    <div class="left-column">
+        <div class="canvas-container game-image-container">
+            <img src="web/no_signal.png" id="gameImage">
+        </div>
+        <table class="info-table">
+            <tbody>
+                <tr>
+                    <td>Step:</td>
+                    <td id="steps">0</td>
+                    <td>Observations:</td>
+                    <td id="observations">0</td>
+                </tr>
+                <tr>
+                    <td>Action:</td>
+                    <td id="action">0</td>
+                    <td>Encode Frequencies (Hz):</td>
+                    <td id="encodeFreqs">0</td>
+                </tr>
+                <tr>
+                    <td>Decode Logits:</td>
+                    <td id="decodeLogits">0</td>
+                    <td>Step Reward:</td>
+                    <td id="stepReward">0</td>
+                </tr>
+                <tr>
+                    <td>Total Reward:</td>
+                    <td id="totalReward">0</td>
+                    <td></td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="right-column">
+        <div class="canvas-container electrode-canvas-container">
+            <canvas id="electrodeCanvas" class="electrode-canvas"></canvas>
+        </div>
+    </div>
+</div>

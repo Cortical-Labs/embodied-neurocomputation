@@ -1,0 +1,7 @@
+{
+    "name":           "Gridworld Navigation",
+    "version":        "1.0.0",
+    "description":    "Gridworld food collection using CL-API and the Embodied Neurocomputation Framework.",
+    "author":         "Cortical Labs and Honda Research Institute Europe",
+    "config_version": 1
+}

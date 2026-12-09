@@ -1,0 +1,116 @@
+{
+    "name": "Input Encoding Game Demo",
+    "timeout_s": 14400,
+    "config_version": 1,
+    "env_config": {
+        "render_mode": "rgb_array",
+        "layout": [
+            "######",
+            "# A  #",
+            "#    #",
+            "#  F #",
+            "#    #",
+            "######"
+        ],
+        "visual_cell_size": 20,
+        "max_steps": 30,
+        "seed": 123
+    },
+    "stop_after_seconds": null,
+    "show_render": false,
+    "trial": {
+        "baseline_steps": 120,
+        "ticks_per_step": 2,
+        "ticks_per_second": 2.0,
+        "pacing_design": {
+            "ticks_per_pacing_stim": 2
+        },
+        "encoding_designs": [
+            {
+                "stim_design": [80, -2.5, 80, 2.5],
+                "channel_set": [
+                    18,         42,
+                        27, 35,
+                        28, 36,
+                    21,         45
+                ],
+                "max_burst_duration_sec": 1.1,
+                "min_obs_value": -1.0,
+                "max_obs_value": 1.0,
+                "frequency_range_hz": {
+                    "min": 4.0,
+                    "max": 40.0
+                }
+            }
+        ],
+        "decoding_design": {
+            "action_channel_map": [
+                {
+                    "name": "forward",
+                    "channels": [
+                        50, 58,
+                        51, 59,
+                        52, 60,
+                        53, 61
+                    ]
+                },
+                {
+                    "name": "left",
+                    "channels": [
+                        22, 30, 38, 46,
+                        23, 31, 39, 47
+                    ]
+                },
+                {
+                    "name": "right",
+                    "channels": [
+                        16, 24, 32, 40,
+                        17, 25, 33, 41
+                    ]
+                }
+            ]
+        },
+        "training": true,
+        "steps_per_feedback": 1,
+        "positive_reward_threshold": 0.0,
+        "positive_feedback_design": {
+            "stim_design": [80, -2.5, 80, 2.5],
+            "channel_set": [
+                16, 24, 32, 40,
+                17, 25, 33, 41,
+                18,         42, 50, 58,
+                    27, 35,     51, 59,
+                    28, 36,     52, 60,
+                21,         45, 53, 61,
+                22, 30, 38, 46,
+                23, 31, 39, 47
+            ],
+            "burst_frequency_hz": 100.0,
+            "burst_duration_sec": 0.08,
+            "burst_period_hz": 2.0,
+            "duration_sec": 2.0
+        },
+        "negative_feedback_design": {
+            "stim_design": [80, -2.5, 80, 2.5],
+            "channel_set": [
+                16, 24, 32, 40,
+                17, 25, 33, 41,
+                18,         42, 50, 58,
+                    27, 35,     51, 59,
+                    28, 36,     52, 60,
+                21,         45, 53, 61,
+                22, 30, 38, 46,
+                23, 31, 39, 47
+            ],
+            "frequency_range_hz": {
+                "min": 3.0,
+                "max": 25.0
+            },
+            "channel_probability": 0.3333333333333333,
+            "duration_sec": 2.0,
+            "random_seed": 42
+        },
+        "post_game_rest_secs": 120.0
+    },
+    "num_episodes": 5
+}

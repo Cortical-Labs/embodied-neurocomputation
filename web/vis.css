@@ -1,0 +1,95 @@
+.visualiser-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    align-items: start;
+}
+
+.left-column,
+.right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+    /* Fix for grid item overflow in Firefox */
+}
+
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.info-table td {
+    padding: 4px 8px;
+}
+
+.info-table.no-lr td {
+    padding: 4px 0;
+}
+
+.info-table td:nth-child(odd) {
+    width: 33.33%;
+}
+
+.info-table.no-lr td:nth-child(odd) {
+    width: 40%;
+    font-weight: 550;
+}
+
+.info-table td:nth-child(2) {
+    padding-right: 24px;
+}
+
+.info-table.no-lr td:nth-child(2) {
+    padding-right: 0;
+}
+
+.info-table td:nth-child(even) {
+    width: 16.67%;
+    text-align: right;
+    font-weight: 550;
+}
+
+.info-table.no-lr td:nth-child(even) {
+    width: 60%;
+    text-align: right;
+    font-weight: 500;
+}
+
+.canvas-container {
+    /* width: 100%;
+    height: auto; */
+    margin: 0;
+    background: transparent;
+}
+
+.game-image-container {
+    aspect-ratio: 1 / 1;
+}
+
+.electrode-canvas-container {
+    aspect-ratio: 1 / 1;
+}
+
+.game-info {
+    background-color: rgb(32, 32, 32);
+}
+
+canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+    font-smooth: never;
+    -webkit-font-smoothing: none;
+}
+
+canvas.electrode-canvas {
+    background: transparent;
+}
+
+#gameImage {
+    width: 100%;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
